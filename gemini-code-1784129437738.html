@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>TrendHive Global Enterprises | Premium Shopping Hub India</title>
+  <meta name="description" content="Shop Office Stationery, Mobile Accessories, Home & Kitchen, Electronics, and Fashion Accessories at TrendHive Global Enterprises India. Express shipping & secure checkout.">
+  <meta name="keywords" content="TrendHive, e-commerce India, online shopping, mobile accessories, office stationery, home decor, electronics accessories">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://trendhive.pages.dev/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://trendhive.pages.dev/">
+  <meta property="og:title" content="TrendHive Global Enterprises | Premium Shopping Hub India">
+  <meta property="og:description" content="Premium shopping destination for global quality essentials. Fast Delivery, secure UPI/Razorpay integrations.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1572584642822-6f8de0243c93?auto=format&fit=crop&w=1200&h=630&q=80">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://trendhive.pages.dev/">
+  <meta property="twitter:title" content="TrendHive Global Enterprises">
+  <meta property="twitter:description" content="Premium shopping destination for global quality essentials. Fast Delivery, secure UPI/Razorpay integrations.">
+  
+  <!-- CSS Styling -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Preconnect to CDN & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="light-theme">
+
+  <!-- Header -->
+  <header class="sticky-header">
+    <div class="header-container">
+      <div class="logo-area">
+        <a href="#home" class="logo">Trend<span>Hive</span></a>
+      </div>
+      
+      <div class="search-bar-container">
+        <input type="text" id="live-search" placeholder="Search office stationery, electronics, fashion..." autocomplete="off">
+        <div id="search-suggestions" class="search-suggestions hidden"></div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#home" class="nav-item">Home</a>
+        <a href="#shop" class="nav-item">Shop</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#admin" class="nav-item">Admin Panel</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode" class="icon-btn">🌓</button>
+        <button id="wishlist-btn" class="icon-btn" aria-label="Wishlist">❤️ <span id="wishlist-count" class="badge">0</span></button>
+        <button id="cart-btn" class="icon-btn" aria-label="Shopping Cart">🛒 <span id="cart-count" class="badge">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Viewport Router -->
+  <main id="app-viewport">
+    <!-- Pages dynamically inject here -->
+  </main>
+
+  <!-- Global Modals (Cart Drawer, Quick Checkout) -->
+  <div id="cart-drawer" class="drawer hidden">
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <h3>Your Shopping Cart</h3>
+        <button onclick="toggleCartDrawer()" class="close-btn">&times;</button>
+      </div>
+      <div id="cart-items-container"></div>
+      <div class="drawer-footer">
+        <div class="summary-line"><span>Subtotal:</span><span id="cart-subtotal">₹0.00</span></div>
+        <button onclick="navigateToCheckout()" class="btn btn-primary btn-block">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Floating Buttons -->
+  <div class="floating-actions">
+    <a href="https://wa.me/919999999999?text=Hi%20TrendHive!%20I%20have%20an%20inquiry." class="float-btn whatsapp-btn" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <button id="back-to-top" class="float-btn top-btn hidden">▲ Top</button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-info">
+        <h3>TrendHive Global Enterprises</h3>
+        <p>Premium multi-category hub in India. Delivering quality and value across 6 diverse portfolios directly to your doorstep.</p>
+        <p>Email: support@trendhive.com | Phone: +91 11 4050 9000</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#shop">Our Catalog</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-policies">
+        <h4>Our Policies</h4>
+        <ul>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms & Conditions</a></li>
+          <li><a href="#returns">Refund & Return Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 TrendHive Global Enterprises. All Rights Reserved. Designed for fast Cloudflare Edge Delivery.</p>
+    </div>
+  </footer>
+
+  <!-- Application Javascript Modules -->
+  <script src="app.js"></script>
+</body>
+</html>

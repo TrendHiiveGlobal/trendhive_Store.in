@@ -1,0 +1,13 @@
+name = "trendhive-api"
+main = "worker.js"
+compatibility_date = "2026-07-15"
+
+# Environment Variables
+[vars]
+ADMIN_SECRET_TOKEN = "TrendHiveMasterKey2026"
+
+# D1 Database Bindings
+[[d1_databases]]
+binding = "DB"
+database_name = "trendhive-d1"
+database_id = "your-cloudflare-d1-database-uuid-here"
